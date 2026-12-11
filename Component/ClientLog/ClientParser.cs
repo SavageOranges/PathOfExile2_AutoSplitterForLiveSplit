@@ -5,15 +5,17 @@ namespace LiveSplit.PathOfExile2AutoSplitter.Component.ClientLog
     public class ClientParser
     {
         // TODO Move to constants
-        private static readonly string TIMESTAMP_SECTION = @"^[^ ]+ [^ ]+ (\d+)";
+        // Events must follow the "[INFO Client 123] " tag directly, so chat lines can't trigger them.
+        private static readonly string TIMESTAMP_SECTION = @"^[^ ]+ [^ ]+ (\d+) [^ ]+ \[[^\]]* Client \d+\] ";
 
-        private static readonly Regex START = new Regex(TIMESTAMP_SECTION + @".*Got Instance Details");
+        private static readonly Regex START = new Regex(TIMESTAMP_SECTION + @"Got Instance Details");
 
         private static readonly Regex AREA_NAME = new Regex(
-            TIMESTAMP_SECTION + @".*Generating level \d+ area ""([^""]+)"""
+            TIMESTAMP_SECTION + @"Generating level \d+ area ""([^""]+)"""
         );
 
-        private static readonly Regex LEVEL_UP = new Regex(TIMESTAMP_SECTION + @".* is now level (\d+)$");
+        // Chat has a ':' after the sender, the game's level-up line doesn't.
+        private static readonly Regex LEVEL_UP = new Regex(TIMESTAMP_SECTION + @"(?:: )?[^:]* is now level (\d+)$");
 
         private IClientEventHandler _splitter;
 
