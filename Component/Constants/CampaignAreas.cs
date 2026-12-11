@@ -600,183 +600,213 @@ namespace LiveSplit.PathOfExile2AutoSplitter.Component.Constants
         };
         #endregion
         
-        #region Interlude 1
-        public static readonly CampaignAreaDto TheRefuge = new CampaignAreaDto
+        #region Act 5
+        public static readonly CampaignAreaDto OriathHarbour = new CampaignAreaDto
         {
-            AreaId = "P1_Town",
-            AreaName = "The Refuge",
+            AreaId = "G5_1",
+            AreaName = "Oriath Harbour",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto TheHideaway = new CampaignAreaDto
+        {
+            AreaId = "G5_town",
+            AreaName = "The Hideaway",
             IconType = EnIconType.Town,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto ScorchedFarmlands = new CampaignAreaDto
+        public static readonly CampaignAreaDto SlumsOfTheopolis = new CampaignAreaDto
         {
-            AreaId = "P1_1",
-            AreaName = "Scorched Farmlands",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto StonesOfSerle = new CampaignAreaDto
-        {
-            AreaId = "P1_2",
-            AreaName = "Stones of Serle",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto TheBlackwood = new CampaignAreaDto
-        {
-            AreaId = "P1_3",
-            AreaName = "The Blackwood",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto Holten = new CampaignAreaDto
-        {
-            AreaId = "P1_4",
-            AreaName = "Holten",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto Wolvenhold = new CampaignAreaDto
-        {
-            AreaId = "P1_5",
-            AreaName = "Wolvenhold",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto HoltenEstate = new CampaignAreaDto
-        {
-            AreaId = "P1_6",
-            AreaName = "Holten Estate",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        #endregion
-        
-        #region Interlude 2
-        public static readonly CampaignAreaDto TheKhariBazaar = new CampaignAreaDto
-        {
-            AreaId = "P2_Town",
-            AreaName = "The Khari Bazaar",
-            IconType = EnIconType.Town,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto TheKhariCrossing = new CampaignAreaDto
-        {
-            AreaId = "P2_1",
-            AreaName = "The Khari Crossing",
+            AreaId = "G5_2",
+            AreaName = "Slums of Theopolis",
             IconType = EnIconType.NoWaypoint,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto PoolsOfKhatal = new CampaignAreaDto
+        public static readonly CampaignAreaDto TheCisterns = new CampaignAreaDto
         {
-            AreaId = "P2_2",
-            AreaName = "Pools of Khatal",
+            AreaId = "G5_3_1",
+            AreaName = "The Cisterns",
             IconType = EnIconType.Waypoint,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto SelKhariSanctuary = new CampaignAreaDto
+        public static readonly CampaignAreaDto PlazaOfPatrons = new CampaignAreaDto
         {
-            AreaId = "P2_3",
-            AreaName = "Sel Khari Sanctuary",
+            AreaId = "G5_5",
+            AreaName = "Plaza of Patrons",
             IconType = EnIconType.Waypoint,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto TheGalaiGates = new CampaignAreaDto
+        public static readonly CampaignAreaDto TheGrandArena = new CampaignAreaDto
         {
-            AreaId = "P2_5",
-            AreaName = "The Galai Gates",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto Qimah = new CampaignAreaDto
-        {
-            AreaId = "P2_6",
-            AreaName = "Qimah",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto QimahReservoir = new CampaignAreaDto
-        {
-            AreaId = "P2_7",
-            AreaName = "Qimah Reservoir",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        #endregion
-        
-        #region Interlude 3
-        public static readonly CampaignAreaDto TheGlade = new CampaignAreaDto
-        {
-            AreaId = "P3_Town",
-            AreaName = "The Glade",
-            IconType = EnIconType.Town,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto AshenForest = new CampaignAreaDto
-        {
-            AreaId = "P3_1",
-            AreaName = "Ashen Forest",
-            IconType = EnIconType.NoWaypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto KriarVillage = new CampaignAreaDto
-        {
-            AreaId = "P3_2",
-            AreaName = "Kriar Village",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto GlacialTarn = new CampaignAreaDto
-        {
-            AreaId = "P3_3",
-            AreaName = "Glacial Tarn",
-            IconType = EnIconType.Waypoint,
-            IsMandatory = true
-        };
-        
-        public static readonly CampaignAreaDto HowlingCaves = new CampaignAreaDto
-        {
-            AreaId = "P3_4",
-            AreaName = "Howling Caves",
+            AreaId = "G5_6",
+            AreaName = "The Grand Arena",
             IconType = EnIconType.Waypoint,
             IsMandatory = false
         };
         
-        public static readonly CampaignAreaDto KriarPeaks = new CampaignAreaDto
+        public static readonly CampaignAreaDto EternalPantheon = new CampaignAreaDto
         {
-            AreaId = "P3_5",
-            AreaName = "Kriar Peaks",
+            AreaId = "G5_7",
+            AreaName = "Eternal Pantheon",
             IconType = EnIconType.Waypoint,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto EtchedRavine = new CampaignAreaDto
+        public static readonly CampaignAreaDto TheHallowedTombs = new CampaignAreaDto
         {
-            AreaId = "P3_6",
-            AreaName = "Etched Ravine",
+            AreaId = "G5_8_1",
+            AreaName = "The Hallowed Tombs",
             IconType = EnIconType.Waypoint,
             IsMandatory = true
         };
         
-        public static readonly CampaignAreaDto CuachicVault = new CampaignAreaDto
+        public static readonly CampaignAreaDto BlightedCrypt = new CampaignAreaDto
         {
-            AreaId = "P3_7",
-            AreaName = "The Cuachic Vault",
+            AreaId = "G5_8_2",
+            AreaName = "Blighted Crypt",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = false
+        };
+        
+        public static readonly CampaignAreaDto GardensOfCecilia = new CampaignAreaDto
+        {
+            AreaId = "G5_9",
+            AreaName = "Gardens of Cecilia",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto FallenEstates = new CampaignAreaDto
+        {
+            AreaId = "G5_10",
+            AreaName = "Fallen Estates",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto EstateOfTheHighTemplar = new CampaignAreaDto
+        {
+            AreaId = "G5_11",
+            AreaName = "Estate of the High Templar",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto TheUndercroft = new CampaignAreaDto
+        {
+            AreaId = "G5_12",
+            AreaName = "The Undercroft",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto DenOfPleasure = new CampaignAreaDto
+        {
+            AreaId = "G5_4",
+            AreaName = "Den of Pleasure",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = false
+        };
+        
+        public static readonly CampaignAreaDto CradleOfTheNine = new CampaignAreaDto
+        {
+            AreaId = "G5_13",
+            AreaName = "Cradle of the Nine",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto TheProcessionHall = new CampaignAreaDto
+        {
+            AreaId = "G5_14",
+            AreaName = "The Procession Hall",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto NobleTerraces = new CampaignAreaDto
+        {
+            AreaId = "G5_15",
+            AreaName = "Noble Terraces",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto SquareOfTheSaviour = new CampaignAreaDto
+        {
+            AreaId = "G5_16",
+            AreaName = "Square of the Saviour",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        #endregion
+        
+        #region Act 6
+        public static readonly CampaignAreaDto AllThatRemains = new CampaignAreaDto
+        {
+            AreaId = "G6_town",
+            AreaName = "All That Remains",
+            IconType = EnIconType.Town,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto CorruptedExpanse = new CampaignAreaDto
+        {
+            AreaId = "G6_1",
+            AreaName = "Corrupted Expanse",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto AsalasDream = new CampaignAreaDto
+        {
+            AreaId = "G6_2",
+            AreaName = "Asala's Dream",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto DoryanisDream = new CampaignAreaDto
+        {
+            AreaId = "G6_3",
+            AreaName = "Doryani's Dream",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto TavakaisDream = new CampaignAreaDto
+        {
+            AreaId = "G6_4",
+            AreaName = "Tavakai's Dream",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto OrianasDream = new CampaignAreaDto
+        {
+            AreaId = "G6_5",
+            AreaName = "Oriana's Dream",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto DomainOfTheBeast = new CampaignAreaDto
+        {
+            AreaId = "G6_6_1",
+            AreaName = "Domain of the Beast",
+            IconType = EnIconType.Waypoint,
+            IsMandatory = true
+        };
+        
+        public static readonly CampaignAreaDto NexusOfNightmare = new CampaignAreaDto
+        {
+            AreaId = "G6_6_2",
+            AreaName = "Nexus of Nightmare",
             IconType = EnIconType.Waypoint,
             IsMandatory = true
         };

@@ -15,7 +15,7 @@ namespace LiveSplit.PathOfExile2AutoSplitter.Component
         public string Description => "An AutoSplitter for Path of Exile 2";
         public string UpdateName => "Path of Exile 2";
         public string UpdateURL => "http://raw.githubusercontent.com/SavageOranges/PathOfExile2_AutoSplitterForLiveSplit/master/Component/DLL/";
-        public Version Version => Version.Parse("1.0.1");
+        public Version Version => Version.Parse("1.1.0");
         public string XMLURL => UpdateURL + "updates.xml";
         
         public IComponent Create(LiveSplitState state)
