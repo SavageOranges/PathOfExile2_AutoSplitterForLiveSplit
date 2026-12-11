@@ -110,33 +110,35 @@ namespace LiveSplit.PathOfExile2AutoSplitter.Component.Timer
             AddCampaignArea(CampaignAreas.Ngakanu);
             AddCampaignArea(CampaignAreas.HeartOfTheTribe);
             
-            // Interlude 1 Areas
-            AddCampaignArea(CampaignAreas.TheRefuge);
-            AddCampaignArea(CampaignAreas.ScorchedFarmlands);
-            AddCampaignArea(CampaignAreas.StonesOfSerle);
-            AddCampaignArea(CampaignAreas.TheBlackwood);
-            AddCampaignArea(CampaignAreas.Holten);
-            AddCampaignArea(CampaignAreas.Wolvenhold);
-            AddCampaignArea(CampaignAreas.HoltenEstate);
+            // Act 5 Areas
+            AddCampaignArea(CampaignAreas.OriathHarbour);
+            AddCampaignArea(CampaignAreas.TheHideaway);
+            AddCampaignArea(CampaignAreas.SlumsOfTheopolis);
+            AddCampaignArea(CampaignAreas.TheCisterns);
+            AddCampaignArea(CampaignAreas.PlazaOfPatrons);
+            AddCampaignArea(CampaignAreas.TheGrandArena);
+            AddCampaignArea(CampaignAreas.EternalPantheon);
+            AddCampaignArea(CampaignAreas.TheHallowedTombs);
+            AddCampaignArea(CampaignAreas.BlightedCrypt);
+            AddCampaignArea(CampaignAreas.GardensOfCecilia);
+            AddCampaignArea(CampaignAreas.FallenEstates);
+            AddCampaignArea(CampaignAreas.EstateOfTheHighTemplar);
+            AddCampaignArea(CampaignAreas.TheUndercroft);
+            AddCampaignArea(CampaignAreas.DenOfPleasure);
+            AddCampaignArea(CampaignAreas.CradleOfTheNine);
+            AddCampaignArea(CampaignAreas.TheProcessionHall);
+            AddCampaignArea(CampaignAreas.NobleTerraces);
+            AddCampaignArea(CampaignAreas.SquareOfTheSaviour);
             
-            // Interlude 2 Areas
-            AddCampaignArea(CampaignAreas.TheKhariBazaar);
-            AddCampaignArea(CampaignAreas.TheKhariCrossing);
-            AddCampaignArea(CampaignAreas.PoolsOfKhatal);
-            AddCampaignArea(CampaignAreas.SelKhariSanctuary);
-            AddCampaignArea(CampaignAreas.TheGalaiGates);
-            AddCampaignArea(CampaignAreas.Qimah);
-            AddCampaignArea(CampaignAreas.QimahReservoir);
-            
-            // Interlude 3 Areas
-            AddCampaignArea(CampaignAreas.TheGlade);
-            AddCampaignArea(CampaignAreas.AshenForest);
-            AddCampaignArea(CampaignAreas.KriarVillage);
-            AddCampaignArea(CampaignAreas.GlacialTarn);
-            AddCampaignArea(CampaignAreas.HowlingCaves);
-            AddCampaignArea(CampaignAreas.KriarPeaks);
-            AddCampaignArea(CampaignAreas.EtchedRavine);
-            AddCampaignArea(CampaignAreas.CuachicVault);
+            // Act 6 Areas
+            AddCampaignArea(CampaignAreas.AllThatRemains);
+            AddCampaignArea(CampaignAreas.CorruptedExpanse);
+            AddCampaignArea(CampaignAreas.AsalasDream);
+            AddCampaignArea(CampaignAreas.DoryanisDream);
+            AddCampaignArea(CampaignAreas.TavakaisDream);
+            AddCampaignArea(CampaignAreas.OrianasDream);
+            AddCampaignArea(CampaignAreas.DomainOfTheBeast);
+            AddCampaignArea(CampaignAreas.NexusOfNightmare);
             
             // Endgame Area (Stop timer trigger)
             AddCampaignArea(CampaignAreas.TheZigguratRefuge);
